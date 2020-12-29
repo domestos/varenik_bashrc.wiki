@@ -14,7 +14,16 @@
 1) On Server Side: Generation ssh key
    ` ssh-keygen -t rsa` (set passphrase)
 2) On Server Side: Add the public key to file  _/home/sshuser/ssh/knon_hosts_ . For this used command:
-   ` ssh-copy-id -i name_key.pub sshuser@ub`
+   ` ssh-copy-id -i name_key.pub sshuser@hostname`
 3) Provide the private key for the Client (ssh-client uses the private key)
 
 #Edit sshd_config 
+   `sudo nano /etc/ssh/sshd_config`
+1) Edit port: _**Port 2222**_
+2) Enable ssh_key Auth: _**PubkeyAuthentication yes**_
+3) Disable root access:  _**PermitRootLogin no**_
+4) Disable password access: **_PasswordAuthentication no_**
+5) Disable access with empty password: _**PermitEmptyPasswords no**_
+
+#Restar ssh service
+`service sshd restart`
