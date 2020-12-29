@@ -27,3 +27,5 @@
 
 #Restar ssh service
 `service sshd restart`
+# Config SFTP
+https://www.cloudbooklet.com/how-to-setup-sftp-chroot-jail-on-linux-google-cloud/
