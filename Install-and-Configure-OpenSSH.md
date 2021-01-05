@@ -13,7 +13,7 @@
 #Generate the keys on the Client or Server-side with a passphrase. 
 1) On Server Side: Generation ssh key
    ` ssh-keygen -t rsa` (set passphrase)
-2) On Server Side: Add the public key to file  _/home/sshuser/ssh/knon_hosts_ . For this used command:
+2) On Server Side: Add the public key to file  _/home/sshuser/ssh/authorized_keys_ . For this used command:
    ` ssh-copy-id -i name_key.pub sshuser@hostname`
 3) Provide the private key for the Client (ssh-client uses the private key)
 
